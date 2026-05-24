@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS tasbeh uy ishi</title>
+    <style>
+        body {
+            background-color: white;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            gap: 25px;
+        }
+        .tasbeh-wrapper {
+            position: relative;
+            width: 650px;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #background {
+            width: 100%;
+            height: 150px;
+            background-color: black;
+            position: absolute;
+            z-index: 1
+        }
+        .tasbex-counter {
+            width: 400px;
+            height: 400px;
+            background-color: blueviolet;
+            border-radius: 50px;
+            border: 20px solid black;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-sizing: border-box;
+            padding: 20px;
+            z-index: 2;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .sanoq-div {
+            width: 250px;
+            height: 100px;
+            background-color: black;
+            border-radius: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        #sanoq {
+            font-size: 50px;
+            color: white;
+            margin: 0;
+        }
+        .buttons-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            position: relative;
+        }
+        #count {
+            width: 110px;
+            height: 110px;
+            background-color: black;
+            font-size: 24px;
+            color: green;
+            border-radius: 50%;
+            border: 2px solid white;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        #C {
+            width: 45px;
+            height: 45px;
+            background-color: black;
+            color: red;
+            font-size: 20px;
+            border-radius: 50%;
+            border: 2px solid white;
+            cursor: pointer;
+            position: absolute;
+            right: 40px;
+        }
+        .ikkinchi-tasbex {
+            background-color: green;
+            border: none;
+            padding: 0;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .ikkinchi-tasbex a {
+            font-size: 16px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            display: block;
+            padding: 12px 30px;
+        } 
+    </style>
+</head>
+<body>
+    <div class="tasbeh-wrapper">
+        <div id="background"></div>
+        <div class="tasbex-counter">
+            <div class="sanoq-div">
+                <h1 id="sanoq">0</h1>
+            </div>
+            <div class="buttons-container">
+                <button id="count" onclick="bosilganda()">Count</button>
+                <button id="C" onclick="nollash()">C</button>
+            </div>
+        </div>
+    </div>
+    <button class="ikkinchi-tasbex">
+        <a href="./2tasbex.html">2 Tasbex</a>
+    </button>
+    <script src="./1tasbex.js"></script>
+</body>
+
+</html>
